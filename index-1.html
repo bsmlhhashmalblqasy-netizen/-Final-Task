@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بحث عن CSS</title>
+
+<!-- أكواد CSS -->
+<style>
+
+body {
+    background-color: #f0f7ff;
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+    margin: 30px;
+    color: #333;
+    transition: 0.3s;
+}
+
+h1 {
+    color: #0056a6;
+    text-align: center;
+    background-color: #dceeff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #0066aa;
+    border-bottom: 2px solid #8ecae6;
+    padding-bottom: 5px;
+}
+
+p {
+    font-size: 17px;
+    text-align: justify;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin: 20px 0;
+}
+
+th {
+    background-color: #0066aa;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #aaa;
+    padding: 12px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #eaf4ff;
+}
+
+li {
+    margin: 10px 0;
+}
+
+pre {
+    background-color: #222;
+    color: #00ff99;
+    padding: 20px;
+    border-radius: 10px;
+    overflow-x: auto;
+}
+
+button {
+    background-color: #0066aa;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #003f70;
+}
+
+/* الوضع الداكن */
+
+.dark-mode {
+    background-color: #20242b;
+    color: white;
+}
+
+.dark-mode h1 {
+    background-color: #34495e;
+    color: #8ecae6;
+}
+
+.dark-mode h2 {
+    color: #8ecae6;
+}
+
+.dark-mode table {
+    background-color: #343a40;
+    color: white;
+}
+
+.dark-mode tr:nth-child(even) {
+    background-color: #454d55;
+}
+
+.dark-mode th {
+    background-color: #005080;
+}
+
+.dark-mode td {
+    border-color: #777;
+}
+
+.dark-mode p {
+    color: #eee;
+}
+
+@media (max-width: 600px) {
+    body {
+        margin: 10px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<button onclick="changeMode()">تغيير الوضع</button>
+<button onclick="welcomeMessage()">رسالة ترحيب</button>
+
+<!-- صفحة الغلاف -->
+
+<img src="images/logo.png" alt="شعار معهد الدلتا العالي">
+
+<h1>عنوان البحث: CSS</h1>
+
+<h2>الاسم: اميره عبد الحميد عبد الفتاح محمود</h2>
+<h2>الرقم الجامعي: 2500956</h2>
+<h2>الرقم الجامعي: 2501855</h2>
+<h2>تحت اشراف دكتور: مها زغلول</h2>
+
+<table>
+<tr>
+<th>البيان</th>
+<th>التفاصيل</th>
+</tr>
+
+<tr>
+<td>الاسم</td>
+<td>اميره عبد الحميد عبد الفتاح محمود</td>
+</tr>
+
+<tr>
+<td>الرقم الجامعي</td>
+<td>2500956</td>
+</tr>
+
+<tr>
+<td>الرقم الجامعي</td>
+<td>2501855</td>
+</tr>
+
+<tr>
+<td>تحت اشراف دكتور</td>
+<td>مها زغلول</td>
+</tr>
+</table>
+
+<hr>
+
+<h2>المقدمة</h2>
+
+<p>
+أصبحت مواقع الويب من أهم وسائل التواصل والحصول على المعلومات في العصر الحديث،
+ولذلك لم يعد إنشاء موقع إلكتروني يقتصر على كتابة النصوص فقط، بل أصبح من الضروري
+الاهتمام بشكله وتصميمه وطريقة عرض محتواه. وهنا يأتي دور لغة CSS، التي تُستخدم في
+تنسيق صفحات الويب وإعطائها مظهرًا جذابًا ومنظمًا، مما يساعد المستخدم على تصفح
+الموقع بسهولة.
+</p>
+
+<h2>أولًا: ما هي لغة CSS؟</h2>
+
+<p>
+هي اختصار لعبارة Cascading Style Sheets، وتعني أوراق الأنماط المتتالية.
+وهي لغة تُستخدم لتحديد الشكل والتنسيق الذي تظهر به صفحات مواقع الويب،
+مثل الألوان والخطوط وأحجام النصوص والخلفيات والمسافات بين العناصر.
+</p>
+
+<p>
+وتعمل CSS عادةً مع لغة HTML؛ حيث تُستخدم HTML لبناء هيكل الصفحة وتحديد عناصرها،
+بينما تُستخدم CSS لتنسيق هذه العناصر وتحديد مظهرها.
+</p>
+
+<img src="images/html-css.png" alt="HTML و CSS" width="500">
+
+<h2>ثانيًا: أهمية لغة CSS</h2>
+
+<p>تُعد CSS من الأدوات الأساسية في تصميم المواقع الإلكترونية، وتتمثل أهميتها في:</p>
+
+<ol>
+<li><b>تغيير الألوان:</b> تساعد على اختيار ألوان النصوص والخلفيات.</li>
+<li><b>تنسيق الخطوط:</b> تسمح بتغيير نوع الخط وحجمه وشكله.</li>
+<li><b>تنظيم الصفحة:</b> تساعد على تحديد المسافات والأبعاد وترتيب العناصر.</li>
+<li><b>تحسين تجربة المستخدم:</b> تجعل الموقع أكثر سهولة وراحة.</li>
+<li><b>التوافق مع الأجهزة المختلفة:</b> تساعد على تصميم صفحات تناسب الهواتف والكمبيوتر.</li>
+<li><b>توحيد التصميم:</b> يمكن استخدام ملف CSS واحد لتنسيق عدة صفحات.</li>
+</ol>
+
+<img src="images/css-importance.png" alt="أهمية CSS" width="500">
+
+<h2>ثالثًا: كيف تعمل CSS؟</h2>
+
+<p>
+تعتمد CSS على مجموعة من القواعد التي تحدد العنصر المراد تنسيقه
+والخصائص التي سيتم تطبيقها عليه.
+</p>
+
+<p>مثال على كود CSS:</p>
+
+<pre dir="ltr">
+h1 {
+  color: blue;
+  font-size: 30px;
+}
+</pre>
+
+<p>
+في هذا المثال، يحدد h1 العنوان الذي نريد تنسيقه،
+بينما تحدد color لون النص، وتحدد font-size حجم الخط.
+</p>
+
+<h2>رابعًا: طرق استخدام CSS</h2>
+
+<ol>
+<li><b>CSS الداخلية (Internal):</b> تُكتب داخل عنصر style في صفحة HTML.</li>
+<li><b>CSS الخارجية (External):</b> تُكتب في ملف مستقل امتداده css.</li>
+<li><b>CSS المضمنة (Inline):</b> تُكتب مباشرة داخل العنصر.</li>
+</ol>
+
+<table>
+<tr>
+<th>الطريقة</th>
+<th>مكان كتابتها</th>
+<th>الاستخدام المناسب</th>
+</tr>
+
+<tr>
+<td>Internal</td>
+<td>داخل style</td>
+<td>تنسيق صفحة واحدة</td>
+</tr>
+
+<tr>
+<td>External</td>
+<td>ملف CSS مستقل</td>
+<td>صفحات متعددة</td>
+</tr>
+
+<tr>
+<td>Inline</td>
+<td>داخل العنصر</td>
+<td>تنسيق عنصر معين</td>
+</tr>
+</table>
+
+<p>
+يختلف اختيار الطريقة حسب حجم الموقع وطبيعة العمل،
+لكن استخدام ملف خارجي يساعد على تنظيم الأكواد وإعادة استخدامها.
+</p>
+
+<h2>خامسًا: مميزات CSS</h2>
+
+<p>
+تتميز CSS بسهولة تعديل تصميم الموقع، وتقليل تكرار أكواد التنسيق،
+وتحسين المظهر العام للصفحات، وإمكانية إنشاء تصميمات متنوعة.
+</p>
+
+<p>
+كما تساعد المطورين على فصل محتوى الصفحة عن طريقة عرضه،
+مما يجعل تنظيم الموقع وصيانته وتطويره أكثر سهولة.
+</p>
+
+<img src="images/css-features.png" alt="مميزات CSS" width="500">
+
+<h2>سادسًا: مثال عملي على استخدام CSS</h2>
+
+<p>
+لنفرض أننا نصمم صفحة ويب لمدرسة، ونريد أن يظهر عنوان المدرسة باللون الأزرق،
+وأن تكون خلفية الصفحة فاتحة، وأن تظهر الفقرات بخط واضح.
+يمكننا استخدام HTML لكتابة المحتوى، ثم CSS لتنسيق الألوان والخلفية والخطوط.
+</p>
+
+<h2>الخاتمة</h2>
+
+<p>
+في الختام، تُعد لغة CSS عنصرًا أساسيًا في تصميم مواقع الويب؛ لأنها تمنح الصفحات
+مظهرها وتساعد على تنظيم محتواها وتحسين تجربة المستخدم. كما أن تعلمها يُمثل خطوة
+مهمة لكل من يرغب في دخول مجال تصميم وتطوير المواقع، خاصة عند استخدامها مع HTML
+وJavaScript.
+</p>
+
+<!-- أكواد JavaScript -->
+
+<script>
+
+function changeMode() {
+    document.body.classList.toggle("dark-mode");
+}
+
+function welcomeMessage() {
+    alert("أهلًا وسهلًا بكم في بحث CSS، نتمنى لكم قراءة ممتعة!");
+}
+
+</script>
+
+</body>
+</html>
